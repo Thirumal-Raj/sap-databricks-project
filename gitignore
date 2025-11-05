@@ -1,0 +1,94 @@
+# ============================================
+# SAP Databricks Project - Git Ignore
+# ============================================
+
+# Generated SAP Data (large files)
+sap_synthetic_data/
+*.parquet
+*.csv
+*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Azure
+.azure/
+*.publishsettings
+
+# Databricks
+.databricks/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Database
+*.db
+*.sqlite
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+
+# Credentials
+credentials.json
+secrets.yaml
+*.pem
+*.key
+
+# Azure credentials
+.azure-credentials
+azure.json
+
+# Large data files
+*.dat
+*.bin
